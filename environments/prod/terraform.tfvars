@@ -1,0 +1,6 @@
+vpc_cidr         = "10.0.0.0/16"
+ami              = "ami-0f58b397bc5c1f2e8"
+instance_type    = "t2.micro"
+key_name         = "my-key"
+public_key_path  = "~/.ssh/id_rsa.pub"
+my_ip            = "YOUR_IP/32"
